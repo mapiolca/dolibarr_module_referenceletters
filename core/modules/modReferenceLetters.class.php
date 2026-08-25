@@ -61,13 +61,12 @@ class modReferenceLetters extends DolibarrModules
 		// (where XXX is value of numeric property 'numero' of module)
 		$this->description = "Description of module ReferenceLetters";
 		// Possible values for version are: 'development', 'experimental' or version
-		$this->version = '2.5.3';
+		$this->version = '2.5.4';
 		// Key used in llx_const table to save module status enabled/disabled
 		// (where MYMODULE is value of property name of module in uppercase)
 		$this->const_name = 'MAIN_MODULE_' . strtoupper($this->name);
 		// Where to store the module in setup page
 		// (0=common,1=interface,2=others,3=very specific)
-		$this->special = 2;
 		// Name of image file used for this module.
 		// If file is in theme/yourtheme/img directory under name object_pictovalue.png
 		// use this->picto='pictovalue'
@@ -267,7 +266,7 @@ class modReferenceLetters extends DolibarrModules
 			$conf->referenceletters = ( object ) array ();
 			$conf->referenceletters->enabled = 0;
 		}
-		$this->dictionnaries = array ();
+		$this->dictionaries = array ();
 
 
 		// Boxes
@@ -321,7 +320,7 @@ class modReferenceLetters extends DolibarrModules
 		$r ++;
 
 		// Main menu entries
-		$this->menus = array (); // List of menus to add
+		$this->menu = array (); // List of menus to add
 		$r = 0;
 		$this->menu[$r] = array (
 				'fk_menu' => 0,
